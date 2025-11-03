@@ -1,0 +1,32 @@
+# 🧮 Calculator & Converter – Java Project
+
+## 📘 Overview
+This project is a simple **Java-based console application** that allows users to perform **basic arithmetic calculations** and **unit conversions** in one place.  
+It’s built using **nested switch-case statements** and **Java input handling**, making it a great mini-project for beginners.
+
+---
+
+## ⚙️ Features
+
+### 🔢 Calculator Mode
+Perform basic arithmetic operations:
+- ➕ Addition  
+- ➖ Subtraction  
+- ✖️ Multiplication  
+- ➗ Division  
+- 🧩 Remainder  
+
+### 🔄 Converter Mode
+Easily convert between different units:
+- 🌡️ Fahrenheit ↔ Celsius  
+- ⚖️ Pounds ↔ Kilograms  
+- 💵 Dollars ↔ Rupees  
+
+---
+
+## 💻 How It Works
+1. The program first asks if you want to:
+   - **Convert (1)**  
+   - **Calculate (2)**
+2. Depending on your choice:
+   - If you select **1**, you can pick the conve
