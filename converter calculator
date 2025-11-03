@@ -1,0 +1,112 @@
+import java.util.Scanner;
+
+class calculatorconverter{
+    public static void main (String[]args){
+        Scanner sc=new Scanner (System.in);
+        System.out.println("enter any  choice to convert 1 or to calculate 2");
+        int mainchoice=sc.nextInt();
+        switch(mainchoice){
+            case 1:
+                System.out.println("you are doing conversion");
+                System.out.println("enter which quantity you want to convert 1 for farenheit to celcius,2 for celcius to farenheit,3 for pounds to kg,4 kg to pound ,5 for dollar to rs,6for rs to dollar");
+                int m=sc.nextInt();
+                switch(m){
+                    case 1:
+                        System.out.println("enter the temp in farenheit");
+                        int f=sc.nextInt();
+                        
+                        double C = (f - 32) * 5.0/9.0;
+                        System.out.println("the temp in celcius is "+C);
+                         break;
+                         case 2:
+                             System.out.println("enter the temp in celcius");
+                             int c=sc.nextInt();
+                             
+                             double F= (c * 9.0/5.0) + 32;
+                             System.out.println("temp in farenheit "+F);
+                             break;
+                             case 3:
+                                 System.out.println("enter the weight in pound");
+                                 int p=sc.nextInt();
+                                double kg = p / 2.20462;
+                                System.out.println("your weight in kg is "+kg);
+                                break;
+                                case 4:
+                                    System.out.println("enter the weight in kg");
+                                    int k= sc.nextInt();
+                                  double  pounds = k * 2.20462;
+                                  System.out.println("your weight in pound is "+pounds);
+                                  break;
+                                  case 5:
+                                      System.out.println("enter the amount of dollar you have");
+                                      int d=sc.nextInt();
+                                     double rupees =d * 83.0;
+                                     System.out.println("you amount in rs is "+rupees);
+                                     break;
+                                     case 6:
+                                         System.out.println("enter you amount in rupees");
+                                         int r=sc.nextInt();
+                                         double dollar = r / 83.0;
+                                         System.out.println("your amount in dollar is "+dollar);
+                                         break;
+                                        default:
+                                            System.out.println("entered no is invalid");
+                                            break;
+                                        }
+                 break;               
+                                        
+            case 2:
+                                            
+
+         System.out.println("enter first no.");
+         int n=sc.nextInt();
+         
+         System.out.println("enter second no.");
+         int i=sc.nextInt();
+         System.out.println("enter choice ");
+         int z=sc.nextInt();
+         switch (z){
+          case 1:
+             
+             int a=n+i;
+        System.out.println("sum "+a);
+        break;
+        case 2:
+            int s=n-i;
+          System.out.println("sub "+s);
+          break;
+          case 3:
+              int l=i*n;
+              System.out.println("multi "+l);
+              break;
+              case 4:
+                  int j=n/i;
+                
+                  if(i==0){
+                      System.out.println("infinity");
+                      
+                  }
+                  else{
+                      System.out.println("divide "+j);
+                  }
+                  break;
+         case 5:
+             int f=i%n;
+             System.out.println("remainder "+f);
+             break;
+             default:
+                 System.out.println("invalid");
+                 break;
+                 
+     }
+ }
+}
+ }
+                
+                
+        
+                
+                
+                
+            
+    
